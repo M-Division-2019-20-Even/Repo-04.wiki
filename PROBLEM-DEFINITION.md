@@ -21,4 +21,31 @@ audience
            The robot can be either portable or fixed.
            The robot should play 'acoustic' guitar.
            The robot should be user-friendly.
+### Problem definition version 1:
+           Design a guitar playing robot , which is semi-automatic,it can be either fixed or portable ,it should play 
+           acoustic guitar and last but not the least it should be user-friendly
+
+## Constraints:
+             Robot should not weigh more than 2 kg or the robot should not be too heavy that it damages the bot.
+
+             Dimensions:length and breadth should be within 2 feet.
+
+             Type of guitar being used.
+
+             Time:The model should be ready within 3 months.
+
+             Cost:Cost the robot should be within Rs.5000.
+
+### Problem definition version 2:
+            Design a robot which is not very heavy, it should cover an area of 4 sq.ft it should play acoustic guitar. it 
+            should be ready in three months time and should not cost over 5000 rupees.
+
+## Functions:
+            The robot should be able to play different music according to the user needs,
+            the input can be given through remote or a laptop or a phone app.
+            it should have a pause/play button.
+
+### Problem definition version 3:
+            Design a robot which can play different music and the music should be changed through an app or a remote and 
+            it should have a play or pause button
          
