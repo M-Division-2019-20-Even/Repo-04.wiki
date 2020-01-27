@@ -12,4 +12,13 @@ audience
 |05|What type of guitar you are using?|Acoustic|Constraint and objective|
 |06|Should the robot be user-friendly|Yes|Objective|
 |07|Should the guitar be able to play different tunes?|Yes, the guitar should play at least 5 tunes|Function|
-|08|When do you need the robot?|W
+|08|When do you need the robot?|Within 3 months |Constraint|
+|09|How much should the machine cost?|Try to make it with Rs.5000|Constraint|
+|10|What other options do you want?|The robot should have a pause/play button|Function|
+
+## Objective:
+           The robot should be semi automatic.
+           The robot can be either portable or fixed.
+           The robot should play 'acoustic' guitar.
+           The robot should be user-friendly.
+         
