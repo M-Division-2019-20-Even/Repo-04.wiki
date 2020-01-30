@@ -24,3 +24,12 @@ Presently there are some similar robots which can play guitar, for example :
 
 
 * [A simple DIY](http://learn.linksprite.com/project/arduino-how-to-play-guitar-with-arduino/)
+
+## List of some basic components required
+
+|S.no|Components|Mechanisms|
+|----|----------|----------|
+|1.|Servo motor|an electrical device which can push or rotate an object with great precision|
+|2.|Actuators|a component of a machine that is responsible for moving and controlling a mechanism or system|
+|3.|Breadboard|Gives an easy circuiting way|
+|4.|Arduino Mega 2560|Used for coding the hardware components|
