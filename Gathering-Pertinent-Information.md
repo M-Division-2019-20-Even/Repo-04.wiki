@@ -36,6 +36,9 @@ Presently there are some similar robots which can play guitar, for example :
 
 * [A simple DIY](http://learn.linksprite.com/project/arduino-how-to-play-guitar-with-arduino/)
 
+
+* [A cool strumming bot](https://hackaday.com/2018/01/31/strumbot-the-guitar-that-strums-itself/)
+
 ## List of some basic components required
 
 |S.no|Components|Mechanisms|Link for more info|
