@@ -49,3 +49,29 @@ Presently there are some similar robots which can play guitar, for example :
 |4.|Arduino Mega 2560|Used for coding the hardware components|[Arduino Guide](https://www.arduino.cc/en/Guide/ArduinoMega2560)|
 |5.|Bluetooth Module|Device to control the micro-controller/the robot wirelessly|[Quora link](https://www.quora.com/What-is-a-Bluetooth-module)|
 |6.|Stepper motor|Motors with a special arrangement of coils that allows you to turn a fraction of a degree by sending a pulses to the motor.|[Blog](https://learn.adafruit.com/all-about-stepper-motors)|
+|7.|Pneumatic cyclinder|Mechanical device used to produce a force in linear motion|[Wiki](https://en.wikipedia.org/wiki/Pneumatic_cylinder)|
+
+
+
+## Products available in the market
+
+### Local Market :
+Elek zone : Near KLE Technological University, Vidyanagar, Hubballi
+
+Tweaklabs : Above exploration lab, KLE Technological University campus, Hubballi
+
+
+Sunil electronics : Durgadbail, Hubballi
+
+
+### Online : 
+
+Amazon    
+
+Flipkart
+
+
+IndiaMart 
+
+
+and many more....
