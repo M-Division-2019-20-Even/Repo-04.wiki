@@ -8,4 +8,4 @@ The guitar bot will be controlled through a bluetooth module via an android app
 
 The user interface of the app is like this  :  
 
-![UI](![UI](https://user-images.githubusercontent.com/59868922/80730393-28a35680-8b27-11ea-9a28-7337ada96476.jpg))
+![UI](https://user-images.githubusercontent.com/59868922/80730393-28a35680-8b27-11ea-9a28-7337ada96476.jpg)
